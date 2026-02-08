@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectInspectionProfilesVisibleTreeState">
+    <entry key="Project Default">
+      <profile-state>
+        <expanded-state>
+          <State>
+            <id>Angular</id>
+          </State>
+          <State>
+            <id>Bean Validation</id>
+          </State>
+          <State>
+            <id>CDI (Контексты и внедрение зависимостей)</id>
+          </State>
+          <State>
+            <id>Groovy</id>
+          </State>
+          <State>
+            <id>JSP</id>
+          </State>
+          <State>
+            <id>Java</id>
+          </State>
+          <State>
+            <id>Java 16Помощь в миграции уровня JavaJava</id>
+          </State>
+          <State>
+            <id>Java 9Помощь в миграции уровня JavaJava</id>
+          </State>
+          <State>
+            <id>JavadocJava</id>
+          </State>
+          <State>
+            <id>Kotlin</id>
+          </State>
+          <State>
+            <id>LombokJava</id>
+          </State>
+          <State>
+            <id>Oracle</id>
+          </State>
+          <State>
+            <id>Spring</id>
+          </State>
+          <State>
+            <id>Spring BootSpring</id>
+          </State>
+          <State>
+            <id>Spring CoreSpring</id>
+          </State>
+          <State>
+            <id>Безопасность</id>
+          </State>
+          <State>
+            <id>ВидимостьJava</id>
+          </State>
+          <State>
+            <id>Возможные багиJava</id>
+          </State>
+          <State>
+            <id>Встраиваемые системыПроизводительностьJava</id>
+          </State>
+          <State>
+            <id>Избыточность объявленийJava</id>
+          </State>
+          <State>
+            <id>Избыточные конструкцииKotlin</id>
+          </State>
+          <State>
+            <id>ИмпортыJava</id>
+          </State>
+          <State>
+            <id>ИнициализацияJava</id>
+          </State>
+          <State>
+            <id>КлассСоглашения об именованииJava</id>
+          </State>
+          <State>
+            <id>КодSpring CoreSpring</id>
+          </State>
+          <State>
+            <id>Метрики классовJava</id>
+          </State>
+          <State>
+            <id>Метрики методовJava</id>
+          </State>
+          <State>
+            <id>МногопоточностьJava</id>
+          </State>
+          <State>
+            <id>Многословные или избыточные конструкции кодаJava</id>
+          </State>
+          <State>
+            <id>Общие</id>
+          </State>
+          <State>
+            <id>Помощь в миграции уровня JavaJava</id>
+          </State>
+          <State>
+            <id>Потенциально запутанные конструкции кодаGroovy</id>
+          </State>
+          <State>
+            <id>Проблемы взаимодействия с JavaKotlin</id>
+          </State>
+          <State>
+            <id>Проблемы зависимостейJava</id>
+          </State>
+          <State>
+            <id>Проблемы клонованияJava</id>
+          </State>
+          <State>
+            <id>Проблемы компилятораJava</id>
+          </State>
+          <State>
+            <id>Проблемы наследованияJava</id>
+          </State>
+          <State>
+            <id>Проблемы упаковкиJava</id>
+          </State>
+          <State>
+            <id>ПроизводительностьJava</id>
+          </State>
+          <State>
+            <id>Соглашения об именованииJava</id>
+          </State>
+          <State>
+            <id>Соглашения об именованииKotlin</id>
+          </State>
+          <State>
+            <id>Файлы свойств</id>
+          </State>
+          <State>
+            <id>Файлы свойствJava</id>
+          </State>
+          <State>
+            <id>Языки JVM</id>
+          </State>
+        </expanded-state>
+      </profile-state>
+    </entry>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="JAVA-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
